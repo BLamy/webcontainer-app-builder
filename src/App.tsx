@@ -32,7 +32,7 @@ export function App({ value, overwriteFile, url, applyPatch }) {
       openai
         .createChatCompletion({
           // model: "gpt-3.5-turbo",
-          model: "gpt-3.5-turbo-16k",
+          model: "gpt-4.1",
           // model: "gpt-4",
           messages,
           temperature: 1,
